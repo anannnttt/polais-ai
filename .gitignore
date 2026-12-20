@@ -3,3 +3,7 @@ chroma_db/
 __pycache__/
 .env/.env
 pdfenv2/
+.env
+pdfenv2/
+frontend/node_modules/
+frontend/.next/
