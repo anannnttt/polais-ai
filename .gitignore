@@ -1,3 +1,5 @@
 pdfenv/
 chroma_db/
 __pycache__/
+.env/.env
+pdfenv2/
